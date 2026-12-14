@@ -66,7 +66,7 @@ class ResultViewController: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        loadAudio(resourceName: "natto_bgm_score.wav", resourceType: "")
+        loadAudio(resourceName: "nattoBgmScore", resourceType: "wav")
         setupLayout()
     }
 

@@ -30,9 +30,9 @@
 		0DFEF9CB226362090061167A /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFEF9CA226362090061167A /* Constant.swift */; };
 		0DFEF9E322675BF60061167A /* nattoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFEF9E222675BF60061167A /* nattoUITests.swift */; };
 		0DFEF9F122675CF50061167A /* nattoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFEF9F022675CF50061167A /* nattoTests.swift */; };
-		4343CEA420537F21002CA3BC /* natto_bgm_game.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEA320537F20002CA3BC /* natto_bgm_game.wav */; };
-		4343CEA62053804C002CA3BC /* voice_5.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEA52053804C002CA3BC /* voice_5.wav */; };
-		4343CEAD205386F3002CA3BC /* natto_bgm_score.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEAC205386F3002CA3BC /* natto_bgm_score.wav */; };
+		4343CEA420537F21002CA3BC /* nattoBgmGame.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEA320537F20002CA3BC /* nattoBgmGame.wav */; };
+		4343CEA62053804C002CA3BC /* voiceFive.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEA52053804C002CA3BC /* voiceFive.wav */; };
+		4343CEAD205386F3002CA3BC /* nattoBgmScore.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEAC205386F3002CA3BC /* nattoBgmScore.wav */; };
 		4343CEB12053AB86002CA3BC /* paku.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEB02053AB86002CA3BC /* paku.wav */; };
 		43704C912052E1D900F87562 /* PullNattoScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43704C902052E1D900F87562 /* PullNattoScene.swift */; };
 		439948A4205315480028E85F /* ResultScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439948A3205315480028E85F /* ResultScene.swift */; };
@@ -71,7 +71,7 @@
 		F346A9C8226A3E9D00A051FC /* CGMutablePath+Addition.swift in Sources */ = {isa = PBXBuildFile; fileRef = F346A9C7226A3E9D00A051FC /* CGMutablePath+Addition.swift */; };
 		F346A9CA226A403E00A051FC /* SKShapeNode+Addition.swift in Sources */ = {isa = PBXBuildFile; fileRef = F346A9C9226A403E00A051FC /* SKShapeNode+Addition.swift */; };
 		F39D9424225A411400FD6401 /* SKPhysicsBody+Addition.swift in Sources */ = {isa = PBXBuildFile; fileRef = F39D9423225A411400FD6401 /* SKPhysicsBody+Addition.swift */; };
-		F3C462D8205399CC005725C3 /* voice_5_pitchup.wav in Resources */ = {isa = PBXBuildFile; fileRef = F3C462D7205399CC005725C3 /* voice_5_pitchup.wav */; };
+		F3C462D8205399CC005725C3 /* voiceFivePitchUp.wav in Resources */ = {isa = PBXBuildFile; fileRef = F3C462D7205399CC005725C3 /* voiceFivePitchUp.wav */; };
 		FE85901702B7DA2086DA6F56 /* StoreScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4C996D3844CDB413DB96BD /* StoreScreen.swift */; };
 /* End PBXBuildFile section */
 
@@ -130,10 +130,10 @@
 		208B6984B12BE01585046087 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
 		272FD2A5C4219B04F3B89291 /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = th.lproj/Localizable.strings; sourceTree = "<group>"; };
 		28EB77BF97FA44B8B8F5A31D /* SelectScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SelectScreen.swift; sourceTree = "<group>"; };
-		4343CEA320537F20002CA3BC /* natto_bgm_game.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = natto_bgm_game.wav; sourceTree = "<group>"; };
-		4343CEA52053804C002CA3BC /* voice_5.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = voice_5.wav; sourceTree = "<group>"; };
+		4343CEA320537F20002CA3BC /* nattoBgmGame.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = nattoBgmGame.wav; sourceTree = "<group>"; };
+		4343CEA52053804C002CA3BC /* voiceFive.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = voiceFive.wav; sourceTree = "<group>"; };
 		4343CEA8205381DE002CA3BC /* Social.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Social.framework; path = System/Library/Frameworks/Social.framework; sourceTree = SDKROOT; };
-		4343CEAC205386F3002CA3BC /* natto_bgm_score.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = natto_bgm_score.wav; sourceTree = "<group>"; };
+		4343CEAC205386F3002CA3BC /* nattoBgmScore.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = nattoBgmScore.wav; sourceTree = "<group>"; };
 		4343CEB02053AB86002CA3BC /* paku.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = paku.wav; sourceTree = "<group>"; };
 		43704C902052E1D900F87562 /* PullNattoScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PullNattoScene.swift; sourceTree = "<group>"; };
 		439948A3205315480028E85F /* ResultScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultScene.swift; sourceTree = "<group>"; };
@@ -181,7 +181,7 @@
 		F346A9C7226A3E9D00A051FC /* CGMutablePath+Addition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CGMutablePath+Addition.swift"; sourceTree = "<group>"; };
 		F346A9C9226A403E00A051FC /* SKShapeNode+Addition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SKShapeNode+Addition.swift"; sourceTree = "<group>"; };
 		F39D9423225A411400FD6401 /* SKPhysicsBody+Addition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SKPhysicsBody+Addition.swift"; sourceTree = "<group>"; };
-		F3C462D7205399CC005725C3 /* voice_5_pitchup.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = voice_5_pitchup.wav; sourceTree = "<group>"; };
+		F3C462D7205399CC005725C3 /* voiceFivePitchUp.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = voiceFivePitchUp.wav; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -269,11 +269,11 @@
 		0DF70CF1223E64BA007105D8 /* Sound */ = {
 			isa = PBXGroup;
 			children = (
-				4343CEA52053804C002CA3BC /* voice_5.wav */,
-				4343CEA320537F20002CA3BC /* natto_bgm_game.wav */,
-				4343CEAC205386F3002CA3BC /* natto_bgm_score.wav */,
+				4343CEA52053804C002CA3BC /* voiceFive.wav */,
+				4343CEA320537F20002CA3BC /* nattoBgmGame.wav */,
+				4343CEAC205386F3002CA3BC /* nattoBgmScore.wav */,
 				4343CEB02053AB86002CA3BC /* paku.wav */,
-				F3C462D7205399CC005725C3 /* voice_5_pitchup.wav */,
+				F3C462D7205399CC005725C3 /* voiceFivePitchUp.wav */,
 			);
 			path = Sound;
 			sourceTree = "<group>";
@@ -674,13 +674,13 @@
 				057D3EC92330666A00712E5D /* Contiffi.scnp in Resources */,
 				43D95F2D2052723B00FE1117 /* Assets.xcassets in Resources */,
 				4343CEB12053AB86002CA3BC /* paku.wav in Resources */,
-				4343CEA420537F21002CA3BC /* natto_bgm_game.wav in Resources */,
+				4343CEA420537F21002CA3BC /* nattoBgmGame.wav in Resources */,
 				057D3EC82330666A00712E5D /* confetti.png in Resources */,
 				0D048FC42277FCE500852FFA /* Settings.bundle in Resources */,
-				4343CEA62053804C002CA3BC /* voice_5.wav in Resources */,
+				4343CEA62053804C002CA3BC /* voiceFive.wav in Resources */,
 				43D95F302052723B00FE1117 /* LaunchScreen.storyboard in Resources */,
-				F3C462D8205399CC005725C3 /* voice_5_pitchup.wav in Resources */,
-				4343CEAD205386F3002CA3BC /* natto_bgm_score.wav in Resources */,
+				F3C462D8205399CC005725C3 /* voiceFivePitchUp.wav in Resources */,
+				4343CEAD205386F3002CA3BC /* nattoBgmScore.wav in Resources */,
 				0DCD56CF2348E004008F7BAA /* Localizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
