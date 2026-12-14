@@ -35,7 +35,6 @@
 		4343CEAD205386F3002CA3BC /* natto_bgm_score.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEAC205386F3002CA3BC /* natto_bgm_score.wav */; };
 		4343CEB12053AB86002CA3BC /* paku.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4343CEB02053AB86002CA3BC /* paku.wav */; };
 		43704C912052E1D900F87562 /* PullNattoScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43704C902052E1D900F87562 /* PullNattoScene.swift */; };
-		43704C95205304BF00F87562 /* mame.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 43704C94205304BF00F87562 /* mame.mp3 */; };
 		439948A4205315480028E85F /* ResultScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439948A3205315480028E85F /* ResultScene.swift */; };
 		43D95F202052723B00FE1117 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D95F1F2052723B00FE1117 /* AppDelegate.swift */; };
 		43D95F262052723B00FE1117 /* TitleScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D95F252052723B00FE1117 /* TitleScene.swift */; };
@@ -137,7 +136,6 @@
 		4343CEAC205386F3002CA3BC /* natto_bgm_score.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = natto_bgm_score.wav; sourceTree = "<group>"; };
 		4343CEB02053AB86002CA3BC /* paku.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = paku.wav; sourceTree = "<group>"; };
 		43704C902052E1D900F87562 /* PullNattoScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PullNattoScene.swift; sourceTree = "<group>"; };
-		43704C94205304BF00F87562 /* mame.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = mame.mp3; sourceTree = "<group>"; };
 		439948A3205315480028E85F /* ResultScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultScene.swift; sourceTree = "<group>"; };
 		43D95F1C2052723B00FE1117 /* natto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = natto.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		43D95F1F2052723B00FE1117 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -271,7 +269,6 @@
 		0DF70CF1223E64BA007105D8 /* Sound */ = {
 			isa = PBXGroup;
 			children = (
-				43704C94205304BF00F87562 /* mame.mp3 */,
 				4343CEA52053804C002CA3BC /* voice_5.wav */,
 				4343CEA320537F20002CA3BC /* natto_bgm_game.wav */,
 				4343CEAC205386F3002CA3BC /* natto_bgm_score.wav */,
@@ -682,7 +679,6 @@
 				0D048FC42277FCE500852FFA /* Settings.bundle in Resources */,
 				4343CEA62053804C002CA3BC /* voice_5.wav in Resources */,
 				43D95F302052723B00FE1117 /* LaunchScreen.storyboard in Resources */,
-				43704C95205304BF00F87562 /* mame.mp3 in Resources */,
 				F3C462D8205399CC005725C3 /* voice_5_pitchup.wav in Resources */,
 				4343CEAD205386F3002CA3BC /* natto_bgm_score.wav in Resources */,
 				0DCD56CF2348E004008F7BAA /* Localizable.strings in Resources */,
