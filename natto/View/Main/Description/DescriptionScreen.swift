@@ -51,14 +51,14 @@ struct DescriptionScreen: View {
     let onDismiss: () -> Void
 
     private var pages: [(image: String, text: String)] {
-        let suffix = isRegularRegular ? "ipad" : ""
+        let suffix = isRegularRegular ? "Ipad" : ""
         return [
-            ("nattoTutorial-1", localizeString(key: LocalizeKeys.Description.one)),
-            ("nattoTutorial-2\(suffix)", localizeString(key: LocalizeKeys.Description.two)),
-            ("nattoTutorial-3\(suffix)", localizeString(key: LocalizeKeys.Description.three)),
-            ("nattoTutorial-4\(suffix)", localizeString(key: LocalizeKeys.Description.four)),
-            ("nattoTutorial-5", localizeString(key: LocalizeKeys.Description.five)),
-            ("nattoTutorial-6", localizeString(key: LocalizeKeys.Description.six)),
+            ("nattoTutorialOne", localizeString(key: LocalizeKeys.Description.one)),
+            ("nattoTutorialTwo\(suffix)", localizeString(key: LocalizeKeys.Description.two)),
+            ("nattoTutorialThree\(suffix)", localizeString(key: LocalizeKeys.Description.three)),
+            ("nattoTutorialFour\(suffix)", localizeString(key: LocalizeKeys.Description.four)),
+            ("nattoTutorialFive", localizeString(key: LocalizeKeys.Description.five)),
+            ("nattoTutorialSix", localizeString(key: LocalizeKeys.Description.six)),
         ]
     }
 
@@ -123,7 +123,7 @@ struct DescriptionScreen: View {
 
 #Preview("ページ単体") {
     DescriptionPageView(
-        imageName: "nattoTutorial-1",
+        imageName: "nattoTutorialOne",
         text: "納豆をいっぱい食べよう！",
         backgroundColor: .yellow
     )

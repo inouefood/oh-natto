@@ -10,6 +10,28 @@ import SwiftUI
 
 // MARK: - Screenshot area content
 
+private let tipsFrames = [
+    "nattoTipsZero",
+    "nattoTipsOne",
+    "nattoTipsTwo",
+    "nattoTipsThree",
+    "nattoTipsFour",
+    "nattoTipsFive",
+    "nattoTipsSix",
+    "nattoTipsSeven",
+]
+
+private let wachawachaFrames = [
+    "nattoWachawachaZero",
+    "nattoWachawachaOne",
+    "nattoWachawachaTwo",
+    "nattoWachawachaThree",
+    "nattoWachawachaFour",
+    "nattoWachawachaFive",
+    "nattoWachawachaSix",
+    "nattoWachawachaSeven",
+]
+
 struct ResultScreenContent: View {
     let tipsTitle: String
     let tipsText: String
@@ -22,8 +44,8 @@ struct ResultScreenContent: View {
                 // チップス: 画像のアスペクト比に合わせた自然な高さ
                 ZStack(alignment: .topLeading) {
                     TimelineView(.periodic(from: .now, by: 1.0 / 8.0)) { context in
-                        let frame = Int(context.date.timeIntervalSinceReferenceDate * 8) % 8
-                        Image("natto_tips_\(frame)")
+                        let frame = Int(context.date.timeIntervalSinceReferenceDate * 8) % tipsFrames.count
+                        Image(tipsFrames[frame])
                             .resizable()
                             .scaledToFit()
                             .frame(width: geo.size.width)
@@ -51,8 +73,8 @@ struct ResultScreenContent: View {
                 // スコア: 残りの高さを全て使う
                 ZStack {
                     TimelineView(.periodic(from: .now, by: 1.0 / 8.0)) { context in
-                        let frame = Int(context.date.timeIntervalSinceReferenceDate * 8) % 8
-                        Image("natto_wachawacha_\(frame)")
+                        let frame = Int(context.date.timeIntervalSinceReferenceDate * 8) % wachawachaFrames.count
+                        Image(wachawachaFrames[frame])
                             .resizable()
                             .scaledToFit()
                             .frame(width: geo.size.width)

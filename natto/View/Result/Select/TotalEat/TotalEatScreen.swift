@@ -13,10 +13,10 @@ struct TotalEatScreen: View {
     let onDismiss: () -> Void
 
     private var iconName: String {
-        if totalNattoCount < 3000 { return "totalEat-one" }
-        else if totalNattoCount < 6000 { return "totalEat-two" }
-        else if totalNattoCount < 20000 { return "totalEat-three" }
-        else { return "totalEat-four" }
+        if totalNattoCount < 3000 { return "totalEatOne" }
+        else if totalNattoCount < 6000 { return "totalEatTwo" }
+        else if totalNattoCount < 20000 { return "totalEatThree" }
+        else { return "totalEatFour" }
     }
 
     private var nextGrouthText: String {
