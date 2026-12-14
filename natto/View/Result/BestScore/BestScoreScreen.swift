@@ -8,6 +8,17 @@
 
 import SwiftUI
 
+private let bestScoreFrames = [
+    "nattoBestScoreZero",
+    "nattoBestScoreOne",
+    "nattoBestScoreTwo",
+    "nattoBestScoreThree",
+    "nattoBestScoreFour",
+    "nattoBestScoreFive",
+    "nattoBestScoreSix",
+    "nattoBestScoreSeven",
+]
+
 struct BestScoreScreen: View {
     let score: String
     let onDismiss: () -> Void
@@ -27,8 +38,8 @@ struct BestScoreScreen: View {
                         .padding(.top, 4)
 
                     TimelineView(.periodic(from: .now, by: 1.0 / 8.0)) { context in
-                        let frame = Int(context.date.timeIntervalSinceReferenceDate * 8) % 8
-                        Image("natto_bestscore_\(frame)")
+                        let frame = Int(context.date.timeIntervalSinceReferenceDate * 8) % bestScoreFrames.count
+                        Image(bestScoreFrames[frame])
                             .resizable()
                             .scaledToFit()
                             .padding(.horizontal, 16)

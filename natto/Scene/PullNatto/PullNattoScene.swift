@@ -55,7 +55,7 @@ class PullNattoScene: SKScene{
     
     fileprivate lazy var presenter: PullNattoPresenter! = {
         let presenter = PullNattoPresenterImpl(output: self, model: PullNattoModel())
-        presenter.loadBgmAudio(resourceName:"natto_bgm_game", resourceType: "wav")
+        presenter.loadBgmAudio(resourceName:"nattoBgmGame", resourceType: "wav")
         presenter.loadEffectAudio(resourceName: "paku", resourceType: "wav")
         
         return presenter

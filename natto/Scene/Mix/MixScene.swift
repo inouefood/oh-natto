@@ -51,8 +51,8 @@ class MixScene: SKScene{
     
     fileprivate lazy var presenter: MixPresenter! = {
         let presenter = MixPresenterImpl(output: self, model: MixModel())
-        presenter.loadEffectAudio1(resourceName: "voice_5", resourceType: "wav")
-        presenter.loadEffectAudio2(resourceName: "voice_5_pitchup", resourceType: "wav")
+        presenter.loadEffectAudio1(resourceName: "voiceFive", resourceType: "wav")
+        presenter.loadEffectAudio2(resourceName: "voiceFivePitchUp", resourceType: "wav")
         
         return presenter
     }()
